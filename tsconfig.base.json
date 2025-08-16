@@ -1,0 +1,8 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "mfeUILibrary/*":["./packages/shared-types/mfe-ui-library/components/*"]
+        }
+    }
+}

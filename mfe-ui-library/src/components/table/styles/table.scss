@@ -1,0 +1,28 @@
+.table-wrapper {
+  @apply w-full;
+}
+
+.table-scroll {
+  @apply overflow-y-auto;
+}
+
+.mfe-ui-library-table {
+  @apply w-full border border-gray-300 border-collapse;
+}
+
+.mfe-ui-library-table-header th {
+  @apply sticky top-0 bg-white z-10;
+}
+
+.mfe-ui-library-table-header {
+  @apply sticky top-0;
+}
+
+.mfe-ui-library-table-th,
+.mfe-ui-library-table-td {
+  @apply border border-gray-300 p-2 text-left;
+}
+
+.mfe-ui-library-table thead tr {
+  @apply border-t bg-white;
+}
