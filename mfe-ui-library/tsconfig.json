@@ -22,10 +22,12 @@
     "incremental": true, // Enable incremental compilation by reading/writing information from prior compilations to a file on disk
     "noFallthroughCasesInSwitch": true, // Report errors for fallthrough cases in switch statement
     "emitDeclarationOnly": true,
-    "outDir":"../packages/shared-types/mfe-ui-library",
+    "outDir": "../packages/shared-types/mfe-ui-library",
+    "types": ["jest", "@testing-library/jest-dom/jest-globals"]
   },
   "include": [
-    "src/**/*" // *** The files TypeScript should type check ***
+    "src/**/*", // *** The files TypeScript should type check ***
+    "setupTests.ts"
   ],
-  "exclude": ["node_modules", "build", "dist","src/index.ts"]
+  "exclude": ["node_modules", "build", "dist", "src/index.ts"]
 }

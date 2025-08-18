@@ -5,7 +5,7 @@ export type RendererProps<T> = {
   rowIndex: number | string | "new";
   columnId: string;
   onChange: (valu: any) => void;
-  config: Record<string, any>;
+  config?: Record<string, any>;
   rowData?: any;
 };
 export type ActionRendererProps<T> = {

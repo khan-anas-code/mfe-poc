@@ -17,10 +17,10 @@ import type { RendererProps } from "../types/table.types";
       <option defaultValue={""} value=""></option>
       {props?.config?.options?.map((opt: any) => (
         <option
-          key={opt[props?.config["returnKey"]]}
-          value={opt[props?.config["returnKey"]]}
+          key={opt[props!?.config!?.["returnKey"]]}
+          value={opt[props?.config!?.["returnKey"]]}
         >
-          {opt[props?.config["labelKey"]]}
+          {opt[props?.config!?.["labelKey"]]}
         </option>
       ))}
     </select>
